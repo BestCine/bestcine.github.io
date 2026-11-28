@@ -22,6 +22,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.1.17",
+          "buildVersion": "127",
+          "date": "2026-11-28T22:24:11Z",
+          "localizedDescription": "BestCine v1.1.17 para iOS e iPadOS — descoberta de Smart TVs (Cast / DLNA) corrigida com Bonjour/mDNS, detecção Wi-Fi e busca manual por IP, Controle Parental completo (faixas etárias, PIN local e TV ao vivo infantil) e persistência de login após atualizações (GPL-3.0).",
+          "downloadURL": "https://github.com/BestCine/BestCine/releases/download/v1.1.17/BestCine-iOS-1.1.17.ipa",
+          "size": 73903411,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.1.16",
           "buildVersion": "126",
           "date": "2026-11-27T23:34:07Z",
