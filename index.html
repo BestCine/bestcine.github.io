@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BESTCINE — Central Oficial de Downloads</title>
-  <meta name="description" content="Baixe os aplicativos open-source (GPL-3.0) do BestCine para Windows PC, macOS, Linux, Celular Android, iPhone/iPad, Mi Box, TV Box, Fire TV, Google TV, Smart TV Samsung e Smart TV LG." />
+  <meta name="description" content="Baixe os aplicativos open-source (GPL-3.0) do BestCine para Windows PC, macOS, Linux, Celular Android, iPhone/iPad, Mi Box, TV Box, Fire TV, Google TV, Smart TV Samsung, Smart TV LG e Roku TV." />
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -723,7 +723,7 @@
 
     <div class="rule-bar glass-panel-gold">
       <span class="rule-item">📱 <span><b>Celular / Tablet</b> usa toque na tela</span></span>
-      <span class="rule-item">📺 <span><b>Mi Box / TV Box / Fire TV / Google TV / Samsung / LG</b> usa controle remoto</span></span>
+      <span class="rule-item">📺 <span><b>Mi Box / TV Box / Fire TV / Google TV / Samsung / LG / Roku TV</b> usa controle remoto</span></span>
     </div>
 
     <div class="grid">
@@ -955,6 +955,35 @@
           </a>
         </div>
       </section>
+
+      <!-- 6. ROKU TV -->
+      <section class="card glass-panel full" id="card-roku">
+        <div class="card-top">
+          <div class="icon-badge violet">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><polygon points="10 8.5 15 11 10 13.5 10 8.5" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <div>
+            <div class="font-display card-title">Roku TV · Roku Express · Roku Stick</div>
+            <div class="card-sub">TVs Philco, AOC, Semp, TCL, Britânia, Multi com sistema Roku e aparelhos Roku</div>
+          </div>
+        </div>
+        <p class="desc">
+          Aplicativo dedicado para <strong>Roku OS</strong> desenvolvido em parceria pela comunidade open-source.
+          Para instalar ou atualizar: ative o <b>Modo Desenvolvedor</b> na TV, acesse <code>http://IP-DA-TV</code> no navegador do celular ou PC (na mesma rede Wi-Fi), envie o arquivo <code>.zip</code> em <b>Upload</b> e clique em <b>Install</b> ou <b>Replace</b>.
+        </p>
+        <div class="lg-grid">
+          <a id="dl-roku-zip" class="btn violet shimmer-btn" href="https://github.com/Killerman47/Bestcine-tv-roku/releases/latest/download/bestcine-roku-tv.zip">
+            ⬇️ Baixar para Roku TV (.zip)
+          </a>
+          <a class="btn ghost" href="https://github.com/Killerman47/Bestcine-tv-roku/releases/latest" target="_blank" rel="noopener noreferrer">
+            📋 Ver Novidades e Releases (GitHub)
+          </a>
+        </div>
+        <div class="sub-link">
+          <span id="roku-ver">Sempre baixa a versão mais recente</span> ·
+          Projeto open-source (GPL-3.0) por <a href="https://github.com/Killerman47/Bestcine-tv-roku" target="_blank" rel="noopener noreferrer">Killerman47/Bestcine-tv-roku</a>
+        </div>
+      </section>
     </div>
 
     <section class="howto glass-panel">
@@ -969,9 +998,9 @@
     <section class="howto glass-panel" id="creditos" style="margin-top:18px;">
       <h2 class="font-display">🙏 Créditos Open-Source e Licença (GPL-3.0)</h2>
       <p class="desc" style="margin-bottom:14px;">
-        Os aplicativos <b>BestCine</b> e <b>BestCine TV</b> são projetos independentes, gratuitos e de código aberto distribuídos sob a licença
+        Os aplicativos <b>BestCine</b>, <b>BestCine TV</b> e <b>BestCine TV Roku</b> são projetos independentes, gratuitos e de código aberto distribuídos sob a licença
         <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>GNU General Public License v3.0 (GPL-3.0)</b></a>,
-        construídos como forks modificados com base no excelente trabalho da comunidade open-source abaixo:
+        construídos com base no excelente trabalho da comunidade open-source abaixo:
       </p>
       <div class="steps">
         <div class="step">
@@ -990,6 +1019,13 @@
           <a href="https://github.com/Tapframe" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Tapframe</b></a>.
         </div>
         <div class="step">
+          <strong style="color:#fff;display:block;margin-bottom:6px;">🟣 BestCine TV Roku (Roku TV, Express &amp; Stick)</strong>
+          Desenvolvido e mantido em parceria por
+          <a href="https://github.com/Killerman47" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Killerman47</b></a>
+          no repositório open-source (GPL-3.0)
+          <a href="https://github.com/Killerman47/Bestcine-tv-roku" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Killerman47/Bestcine-tv-roku</b></a>.
+        </div>
+        <div class="step">
           <strong style="color:#fff;display:block;margin-bottom:6px;">🛠️ Bibliotecas e Tecnologias</strong>
           <a href="https://mpv.io/" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">libmpv / mpv</a>,
           <a href="https://ffmpeg.org/" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">FFmpeg</a> (LGPL 2.1+),
@@ -1000,11 +1036,12 @@
         </div>
       </div>
       <p style="margin-top:14px;font-size:0.8rem;color:#94a3b8;line-height:1.55;">
-        <b>Transparência e Aviso Legal:</b> o código-fonte completo de ambos os aplicativos permanece público sob GPL-3.0 em
-        <a href="https://github.com/BestCine/BestCine" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">BestCine/BestCine</a> e
-        <a href="https://github.com/BestCine/BestCine-TV" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">BestCine/BestCine-TV</a>.
+        <b>Transparência e Aviso Legal:</b> o código-fonte completo dos aplicativos permanece público sob GPL-3.0 em
+        <a href="https://github.com/BestCine/BestCine" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">BestCine/BestCine</a>,
+        <a href="https://github.com/BestCine/BestCine-TV" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">BestCine/BestCine-TV</a> e
+        <a href="https://github.com/Killerman47/Bestcine-tv-roku" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">Killerman47/Bestcine-tv-roku</a> (parceiro Roku TV).
         Estes aplicativos atuam exclusivamente como players/clientes multimídia configuráveis pelo usuário e não hospedam, armazenam ou distribuem qualquer conteúdo de mídia.
-        Projeto independente, sem afiliação com <b>iqui27</b>, <b>NuvioMedia</b>, <b>Tapframe</b>, LG, Samsung, Apple ou Google.
+        Projeto independente, sem afiliação com <b>iqui27</b>, <b>NuvioMedia</b>, <b>Tapframe</b>, LG, Samsung, Roku, Apple ou Google.
       </p>
     </section>
   </main>
@@ -1014,14 +1051,16 @@
       <strong class="font-display" style="color:#fff;letter-spacing:0.05em;">BESTCINE</strong> · Software livre (GPL-3.0) ·
       <a href="https://github.com/BestCine/BestCine" target="_blank" rel="noopener">GitHub PC/Mobile</a> ·
       <a href="https://github.com/BestCine/BestCine-TV" target="_blank" rel="noopener">GitHub Smart TVs</a> ·
+      <a href="https://github.com/Killerman47/Bestcine-tv-roku" target="_blank" rel="noopener">GitHub Roku TV</a> ·
       <a href="#creditos">Créditos Open-Source</a> ·
       <a href="https://dsc.gg/bestcine" target="_blank" rel="noopener">Discord Oficial</a>
     </p>
     <p style="margin-top:6px;font-size:0.76rem;color:#64748b;">
-      Créditos upstream:
+      Créditos upstream e parceiros:
       <a href="https://github.com/iqui27/nuvio-native-legacy" target="_blank" rel="noopener">iqui27/nuvio-native-legacy</a> ·
       <a href="https://github.com/NuvioMedia" target="_blank" rel="noopener">NuvioMedia</a> ·
-      <a href="https://github.com/Tapframe" target="_blank" rel="noopener">Tapframe</a>
+      <a href="https://github.com/Tapframe" target="_blank" rel="noopener">Tapframe</a> ·
+      <a href="https://github.com/Killerman47/Bestcine-tv-roku" target="_blank" rel="noopener">Killerman47 (Roku TV)</a>
     </p>
   </footer>
 
@@ -1131,6 +1170,31 @@
           setHref('dl-sam-wgt', rel.assets, function (n) { return /tizen\.wgt$/i.test(n); });
           setHref('dl-lg-ipk', rel.assets, function (n) { return /_arm\.ipk$/i.test(n); });
           setHref('dl-lg-hc', rel.assets, function (n) { return /_arm-highcache\.ipk$/i.test(n); });
+        })
+        .catch(function () {});
+
+      // Atualiza versão exibida e garante fallback caso bestcine-roku-tv.zip ainda não exista na release atual
+      fetch('https://api.github.com/repos/Killerman47/Bestcine-tv-roku/releases/latest')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (rel) {
+          if (!rel) return;
+          if (rel.tag_name) {
+            var rv = document.getElementById('roku-ver');
+            if (rv) rv.textContent = 'Versão atual: ' + rel.tag_name;
+          }
+          if (!rel.assets || !rel.assets.length) return;
+          var hasFixed = false;
+          for (var rIdx = 0; rIdx < rel.assets.length; rIdx++) {
+            if (/^bestcine-roku-tv\.zip$/i.test(rel.assets[rIdx].name)) {
+              hasFixed = true;
+              break;
+            }
+          }
+          if (hasFixed) {
+            setHref('dl-roku-zip', rel.assets, function (n) { return /^bestcine-roku-tv\.zip$/i.test(n); });
+          } else {
+            setHref('dl-roku-zip', rel.assets, function (n) { return /\.zip$/i.test(n); });
+          }
         })
         .catch(function () {});
     })();
