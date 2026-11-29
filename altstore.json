@@ -22,6 +22,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.1.18",
+          "buildVersion": "128",
+          "date": "2026-11-29T06:35:40Z",
+          "localizedDescription": "BestCine v1.1.18 para iOS e iPadOS — sincronização de perfis e avatares com a Conta Nuvio entre PC, celular e TV, correção de episódios sincronizados com numeração absoluta e ajustes de reprodução em Continuar assistindo (GPL-3.0).",
+          "downloadURL": "https://github.com/BestCine/BestCine/releases/download/v1.1.18/BestCine-iOS-1.1.18.ipa",
+          "size": 73926357,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.1.17",
           "buildVersion": "127",
           "date": "2026-11-28T22:24:18Z",
@@ -77,10 +86,10 @@
   ],
   "news": [
     {
-      "title": "BestCine v1.1.17 disponível",
-      "identifier": "bestcine-release-1.1.17",
-      "caption": "Atualização com melhorias de navegação, desempenho e estabilidade no iOS.",
-      "date": "2026-11-28T22:24:18Z",
+      "title": "BestCine v1.1.18 disponível",
+      "identifier": "bestcine-release-1.1.18",
+      "caption": "Sincronização de perfis e avatares com a Conta Nuvio e melhorias de reprodução no iOS.",
+      "date": "2026-11-29T06:35:40Z",
       "tintColor": "#2563EB",
       "appID": "com.bestcine.app",
       "notify": false
