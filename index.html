@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BESTCINE — Central Oficial de Downloads</title>
-  <meta name="description" content="Baixe os aplicativos open-source (GPL-3.0) do BestCine para Windows PC, macOS, Linux, Celular Android, iPhone/iPad, Mi Box, TV Box, Fire TV, Google TV, Smart TV Samsung, Smart TV LG e Roku TV." />
+  <title>BESTCINE — Aplicativos Descontinuados</title>
+  <meta name="description" content="Os aplicativos BestCine e BestCine TV foram descontinuados. O projeto continua funcionando exclusivamente como addon padrão para Stremio / Nuvio." />
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -46,7 +46,6 @@
       font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
 
-    /* Subtle grid overlay + particles canvas (mesmo estilo do site oficial) */
     .grid-overlay {
       position: fixed;
       inset: 0;
@@ -65,7 +64,6 @@
       z-index: 0;
     }
 
-    /* Glass panels oficiais BestCine */
     .glass-panel {
       background: rgba(10, 15, 30, 0.78);
       backdrop-filter: blur(24px);
@@ -112,7 +110,6 @@
       100% { left: 145%; }
     }
 
-    /* Navbar oficial */
     .navbar {
       position: relative;
       z-index: 10;
@@ -227,31 +224,29 @@
       gap: 7px;
       padding: 7px 14px;
       border-radius: 9999px;
-      background: rgba(37, 99, 235, 0.16);
-      border: 1px solid rgba(59, 130, 246, 0.38);
-      color: #93c5fd;
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid rgba(248, 113, 113, 0.40);
+      color: #fca5a5;
       font-size: 0.82rem;
       font-weight: 700;
     }
 
-    .pulse-dot {
+    .status-dot {
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: #34d399;
-      box-shadow: 0 0 10px #34d399;
+      background: #f87171;
+      box-shadow: 0 0 10px #f87171;
     }
 
-    /* Main container */
     main {
       position: relative;
       z-index: 10;
       max-width: 1120px;
       margin: 0 auto;
-      padding: 8px 20px 64px;
+      padding: 18px 20px 64px;
     }
 
-    /* Hero */
     .hero {
       text-align: center;
       margin-bottom: 30px;
@@ -263,9 +258,9 @@
       gap: 8px;
       padding: 6px 15px;
       border-radius: 9999px;
-      background: rgba(37, 99, 235, 0.14);
-      border: 1px solid rgba(96, 165, 250, 0.30);
-      color: #93c5fd;
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid rgba(248, 113, 113, 0.36);
+      color: #fca5a5;
       font-size: 0.76rem;
       font-weight: 800;
       text-transform: uppercase;
@@ -274,67 +269,30 @@
     }
 
     .hero h1 {
-      font-size: clamp(1.9rem, 4.4vw, 3.1rem);
+      font-size: clamp(1.9rem, 4.4vw, 3.05rem);
       font-weight: 800;
       letter-spacing: -0.025em;
       line-height: 1.12;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
 
     .hero p {
       color: var(--muted);
       font-size: clamp(0.98rem, 2vw, 1.12rem);
-      max-width: 660px;
+      max-width: 680px;
       margin: 0 auto;
     }
 
     .hero p strong { color: #e2e8f0; }
 
-    /* Rule bar */
-    .rule-bar {
-      border-radius: 16px;
-      padding: 14px 20px;
-      margin-bottom: 26px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 10px 24px;
-      font-size: 0.9rem;
-      color: #dbeafe;
-    }
-
-    .rule-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-weight: 600;
-    }
-
-    /* Device Grid */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 18px;
-      margin-bottom: 20px;
-    }
-
-    .card {
-      border-radius: 22px;
-      padding: 24px 22px;
+    .notice-card {
+      border-radius: 24px;
+      padding: 30px 26px;
+      margin-bottom: 22px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
-      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      gap: 18px;
     }
-
-    .card:hover {
-      border-color: rgba(59, 130, 246, 0.55);
-      box-shadow: 0 0 40px -12px rgba(37, 99, 235, 0.30), 0 20px 44px -14px rgba(0, 0, 0, 0.85);
-      transform: translateY(-2px);
-    }
-
-    .card.full { grid-column: 1 / -1; }
 
     .card-top {
       display: flex;
@@ -350,70 +308,48 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      background: linear-gradient(135deg, rgba(37, 99, 235, 0.26), rgba(37, 99, 235, 0.08));
-      border: 1px solid rgba(59, 130, 246, 0.38);
-      color: #60a5fa;
-    }
-
-    .icon-badge.green {
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.25), rgba(16, 185, 129, 0.08));
-      border-color: rgba(52, 211, 153, 0.38);
-      color: #34d399;
-    }
-
-    .icon-badge.violet {
-      background: linear-gradient(135deg, rgba(139, 92, 246, 0.28), rgba(139, 92, 246, 0.08));
-      border-color: rgba(167, 139, 250, 0.42);
-      color: #a78bfa;
-    }
-
-    .icon-badge.rose {
-      background: linear-gradient(135deg, rgba(244, 63, 94, 0.24), rgba(244, 63, 94, 0.08));
-      border-color: rgba(251, 113, 133, 0.38);
-      color: #fb7185;
+      background: linear-gradient(135deg, rgba(239, 68, 68, 0.24), rgba(239, 68, 68, 0.08));
+      border: 1px solid rgba(248, 113, 113, 0.42);
+      color: #fca5a5;
     }
 
     .card-title {
-      font-size: 1.22rem;
+      font-size: 1.28rem;
       font-weight: 700;
       color: #ffffff;
       line-height: 1.2;
     }
 
     .card-sub {
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       color: var(--muted);
       margin-top: 3px;
     }
 
     .desc {
-      font-size: 0.91rem;
+      font-size: 0.94rem;
       color: #cbd5e1;
+      line-height: 1.65;
     }
 
     .alert {
-      padding: 10px 13px;
-      border-radius: 12px;
-      font-size: 0.84rem;
+      padding: 13px 16px;
+      border-radius: 14px;
+      font-size: 0.88rem;
       font-weight: 600;
-      line-height: 1.42;
+      line-height: 1.5;
+      background: rgba(59, 130, 246, 0.11);
+      border: 1px solid rgba(96, 165, 250, 0.34);
+      color: #dbeafe;
     }
 
-    .alert.danger {
-      background: rgba(239, 68, 68, 0.12);
-      border: 1px solid rgba(239, 68, 68, 0.38);
-      color: #fca5a5;
+    .actions-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 4px;
     }
 
-    .alert.success {
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(52, 211, 153, 0.35);
-      color: #6ee7b7;
-    }
-
-    .spacer { flex: 1; }
-
-    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -422,7 +358,7 @@
       width: 100%;
       padding: 14px 18px;
       border-radius: 14px;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       font-weight: 800;
       text-decoration: none;
       color: #ffffff;
@@ -441,145 +377,20 @@
       outline: none;
     }
 
-    .btn.green {
-      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
-      border-color: rgba(110, 231, 183, 0.42);
-      box-shadow: 0 10px 25px -6px rgba(16, 185, 129, 0.42);
-    }
-
-    .btn.violet {
-      background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
-      border-color: rgba(196, 181, 253, 0.42);
-      box-shadow: 0 10px 25px -6px rgba(124, 58, 237, 0.46);
-    }
-
     .btn.ghost {
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid rgba(255, 255, 255, 0.14);
       box-shadow: none;
       color: #e2e8f0;
       font-weight: 700;
-      font-size: 0.9rem;
-      padding: 11px 14px;
     }
 
     .btn.ghost:hover, .btn.ghost:focus-visible {
       background: rgba(255, 255, 255, 0.10);
       border-color: rgba(96, 165, 250, 0.65);
+      box-shadow: none;
     }
 
-    .sub-link {
-      text-align: center;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    .sub-link a {
-      color: #60a5fa;
-      text-decoration: underline;
-    }
-
-    .sub-link a:hover { color: #ffffff; }
-
-    /* Samsung model tiles */
-    .samsung-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
-    }
-
-    .sam-tile {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      padding: 15px 16px;
-      border-radius: 15px;
-      background: rgba(37, 99, 235, 0.10);
-      border: 1px solid rgba(59, 130, 246, 0.30);
-      text-decoration: none;
-      color: #fff;
-      transition: background 0.15s ease, border-color 0.15s ease, transform 0.14s ease, box-shadow 0.15s ease;
-    }
-
-    .sam-tile:hover, .sam-tile:focus-visible {
-      background: rgba(37, 99, 235, 0.25);
-      border-color: #60a5fa;
-      box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.35);
-      transform: translateY(-2px);
-      outline: none;
-    }
-
-    .sam-title {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: #fff;
-    }
-
-    .sam-models {
-      font-size: 0.80rem;
-      color: #cbd5e1;
-    }
-
-    .sam-meta {
-      margin-top: 6px;
-      display: inline-block;
-      align-self: flex-start;
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: #93c5fd;
-      background: rgba(37, 99, 235, 0.22);
-      border: 1px solid rgba(96, 165, 250, 0.28);
-      padding: 2px 9px;
-      border-radius: 9999px;
-    }
-
-    /* LG Copy box */
-    .copy-box {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      background: rgba(2, 6, 23, 0.72);
-      border: 1px solid rgba(59, 130, 246, 0.28);
-      border-radius: 14px;
-      padding: 10px 14px;
-    }
-
-    .copy-url {
-      flex: 1 1 260px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.82rem;
-      color: #93c5fd;
-      word-break: break-all;
-      user-select: all;
-    }
-
-    .copy-btn {
-      padding: 9px 16px;
-      border-radius: 10px;
-      border: 1px solid rgba(96, 165, 250, 0.5);
-      background: linear-gradient(135deg, #2563eb, #1d4ed8);
-      color: #fff;
-      font-weight: 700;
-      font-size: 0.84rem;
-      cursor: pointer;
-      transition: filter 0.15s ease, transform 0.12s ease;
-    }
-
-    .copy-btn:hover, .copy-btn:focus-visible {
-      filter: brightness(1.15);
-      transform: translateY(-1px);
-      outline: none;
-    }
-
-    .lg-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 12px;
-    }
-
-    /* How to login */
     .howto {
       border-radius: 20px;
       padding: 22px 24px;
@@ -622,35 +433,6 @@
       margin-right: 8px;
     }
 
-    /* Toast oficial */
-    #toast {
-      position: fixed;
-      bottom: 24px;
-      right: 24px;
-      z-index: 50;
-      display: none;
-      align-items: center;
-      gap: 12px;
-      padding: 14px 18px;
-      border-radius: 16px;
-      border: 1px solid rgba(59, 130, 246, 0.45);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
-    }
-
-    #toast.show { display: flex; }
-
-    .toast-ico {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: rgba(37, 99, 235, 0.22);
-      border: 1px solid rgba(96, 165, 250, 0.4);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1rem;
-    }
-
     footer {
       position: relative;
       z-index: 10;
@@ -673,15 +455,6 @@
   <div class="grid-overlay"></div>
   <canvas id="particles-bg"></canvas>
 
-  <!-- Toast oficial BestCine -->
-  <div id="toast" class="glass-panel">
-    <div class="toast-ico">✨</div>
-    <div>
-      <div style="font-weight:800;font-size:0.88rem;color:#fff;">Link Copiado com Sucesso!</div>
-      <div style="font-size:0.78rem;color:#94a3b8;">Cole em <strong>Settings › Repositories</strong> no Homebrew Channel da TV LG.</div>
-    </div>
-  </div>
-
   <!-- Navbar oficial -->
   <header class="navbar">
     <a class="brand" href="#topo" id="topo">
@@ -691,14 +464,14 @@
       </div>
       <div>
         <span class="font-display brand-name gold-gradient-text">BESTCINE</span>
-        <span class="brand-tag">Aplicativos Oficiais</span>
+        <span class="brand-tag">Comunicado Oficial</span>
       </div>
     </a>
 
     <div class="nav-actions">
-      <span class="ver-pill" id="ver-badge">
-        <span class="pulse-dot"></span>
-        <span>Versão v1.1.18</span>
+      <span class="ver-pill">
+        <span class="status-dot"></span>
+        <span>Apps Descontinuados</span>
       </span>
       <a class="discord-pill" href="https://dsc.gg/bestcine" target="_blank" rel="noopener noreferrer">
         <span class="discord-circle">
@@ -713,493 +486,93 @@
 
   <main>
     <section class="hero">
-      <div class="hero-eyebrow">⚡ Download Direto · 1 Clique · Sem Complicação</div>
-      <h1 class="font-display">Escolha o seu aparelho e <span class="gold-gradient-text">baixe o BestCine</span></h1>
+      <div class="hero-eyebrow">⚠️ Aviso Importante · Apps Descontinuados</div>
+      <h1 class="font-display">Os aplicativos BestCine foram <span class="gold-gradient-text">descontinuados</span></h1>
       <p>
-        Interface moderna em português, suporte a legendas, múltiplos perfis e sincronização na nuvem.
-        <strong>Basta clicar no botão do seu aparelho abaixo.</strong>
+        Os downloads dos aplicativos dedicados (PC, Celular e Smart TVs) foram encerrados.
+        <strong>O BestCine continua disponível normalmente no formato de addon padrão</strong> pelo nosso painel de configuração.
       </p>
     </section>
 
-    <div class="rule-bar glass-panel-gold">
-      <span class="rule-item">📱 <span><b>Celular / Tablet</b> usa toque na tela</span></span>
-      <span class="rule-item">📺 <span><b>Mi Box / TV Box / Fire TV / Google TV / Samsung / LG / Roku TV</b> usa controle remoto</span></span>
-    </div>
-
-    <div class="grid">
-      <!-- 1. WINDOWS PC -->
-      <section class="card glass-panel">
-        <div class="card-top">
-          <div class="icon-badge">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-          </div>
-          <div>
-            <div class="font-display card-title">Windows PC</div>
-            <div class="card-sub">Computador ou Notebook (Windows 10 / 11)</div>
-          </div>
+    <section class="notice-card glass-panel-gold">
+      <div class="card-top">
+        <div class="icon-badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="12"/>
+            <line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
         </div>
-        <p class="desc">
-          Aplicativo oficial para Windows 64-bit com player nativo, Picture-in-Picture, suporte a legendas e atualização automática.
-        </p>
-        <div class="spacer"></div>
-        <a id="dl-win" class="btn shimmer-btn" href="https://github.com/BestCine/BestCine/releases/download/v1.1.18/BestCine-Windows-x64-1.1.18.msi">
-          ⬇️ Baixar para Windows (.msi)
+        <div>
+          <div class="font-display card-title">Mudança de formato — Somente Addon</div>
+          <div class="card-sub">Todos os pacotes e links de download desta página foram removidos</div>
+        </div>
+      </div>
+
+      <p class="desc">
+        Os aplicativos independentes (<strong>BestCine</strong> e <strong>BestCine TV</strong>) tiveram suas rotas exclusivas e compilações descontinuadas.
+        Se você tinha algum deles instalado, basta desinstalar e utilizar o BestCine diretamente como <strong>addon configurável</strong> no Stremio ou cliente compatível com manifestos.
+      </p>
+
+      <div class="alert">
+        💡 <strong>Seu acesso continua no painel web:</strong> todas as suas preferências e seu link pessoal de manifesto continuam disponíveis normalmente em <b>bestcine.dpdns.org/configure</b>.
+      </div>
+
+      <div class="actions-row">
+        <a class="btn shimmer-btn" href="https://bestcine.dpdns.org/configure" target="_blank" rel="noopener noreferrer">
+          ⚙️ Acessar Painel do Addon
         </a>
-        <div class="sub-link">Abra o arquivo baixado e clique em <b>Instalar</b>.</div>
-      </section>
-
-      <!-- 2. CELULAR ANDROID -->
-      <section class="card glass-panel">
-        <div class="card-top">
-          <div class="icon-badge green">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-          </div>
-          <div>
-            <div class="font-display card-title">Celular ou Tablet Android</div>
-            <div class="card-sub">Smartphones e Tablets (toque na tela)</div>
-          </div>
-        </div>
-        <div class="alert danger">
-          ⚠️ NÃO instale esta versão em Mi Box, TV Box, Fire TV ou Google TV — use o botão de TV ao lado!
-        </div>
-        <div class="spacer"></div>
-        <a id="dl-mob-arm64" class="btn green shimmer-btn" href="https://github.com/BestCine/BestCine/releases/download/v1.1.18/BestCine-Android-universal-1.1.18.apk">
-          ⬇️ Baixar para Celular Android (.apk)
+        <a class="btn ghost" href="https://dsc.gg/bestcine" target="_blank" rel="noopener noreferrer">
+          💬 Entrar no Discord Oficial
         </a>
-        <div class="sub-link">
-          <span id="dl-mob-univ">APK único universal (32 e 64 bits) · Android 8+</span>
-        </div>
-      </section>
-
-      <!-- 3. ANDROID TV / GOOGLE TV / MI BOX / FIRE TV -->
-      <section class="card glass-panel-gold">
-        <div class="card-top">
-          <div class="icon-badge violet">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>
-          </div>
-          <div>
-            <div class="font-display card-title">TV Box · Mi Box · Fire TV · Google TV</div>
-            <div class="card-sub">TCL (C6K+), Philips, Sony, Philco, Xiaomi, Chromecast…</div>
-          </div>
-        </div>
-        <div class="alert success">
-          ✅ Versão nativa 60 FPS para <b>controle remoto</b> · Compatível com <b>VoiceView / TalkBack</b> + login por QR Code!
-        </div>
-        <div class="spacer"></div>
-        <a id="dl-tv-armv7" class="btn violet shimmer-btn" href="https://github.com/BestCine/BestCine-TV/releases/latest/download/BestCineTV-android-lite-universal.apk">
-          ⬇️ Baixar para TV / TV Box / Fire TV (.apk)
-        </a>
-        <div class="sub-link" style="margin-top: 10px;">
-          <span style="display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; padding: 6px 12px; border-radius: 10px; background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.35); color: #fde68a; font-weight: 600;">
-            📲 App Downloader (Fire TV / Android TV): <code style="font-size: 1rem; letter-spacing: 0.08em; color: #fff; background: rgba(0,0,0,0.45); padding: 2px 8px; border-radius: 6px;">6617912</code>
-            <button type="button" onclick="navigator.clipboard && navigator.clipboard.writeText('6617912'); this.textContent='Copiado!'; setTimeout(() => this.textContent='Copiar', 1600);" style="cursor: pointer; border: 1px solid rgba(251, 191, 36, 0.45); background: rgba(245, 158, 11, 0.2); color: #fef3c7; border-radius: 6px; padding: 2px 8px; font-size: 0.75rem; font-weight: 700;">Copiar</button>
-          </span>
-        </div>
-        <div class="sub-link">
-          APK único universal (32 e 64 bits) · Android TV 7+ · <a href="https://aftv.news/6617912" target="_blank" rel="noopener" style="color: #93c5fd;">aftv.news/6617912</a>
-        </div>
-      </section>
-
-      <!-- 3B. MACOS -->
-      <section class="card glass-panel">
-        <div class="card-top">
-          <div class="icon-badge">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M2 19h20"/></svg>
-          </div>
-          <div>
-            <div class="font-display card-title">macOS (MacBook / iMac)</div>
-            <div class="card-sub">Apple Silicon (M1–M4) e Intel</div>
-          </div>
-        </div>
-        <p class="desc">
-          Aplicativo nativo para macOS com player acelerado por hardware, suporte a legendas e sincronização com sua conta.
-        </p>
-        <div class="alert" style="background: rgba(59, 130, 246, 0.10); border-color: rgba(96, 165, 250, 0.30); color: #dbeafe; font-size: 0.78rem; line-height: 1.45;">
-          🍎 <b>Aviso do macOS ao abrir pela 1ª vez?</b> (padrão da Apple para apps open-source fora da App Store): arraste para <b>Aplicativos</b>, tente abrir, clique em <b>OK</b> (não mova para a Lixeira) e vá em <b>Ajustes do Sistema › Privacidade e Segurança › Abrir Mesmo Assim</b>.
-          <details style="margin-top: 6px; cursor: pointer;">
-            <summary style="color: #93c5fd; font-weight: 600;">Ou liberar em 1 comando no Terminal</summary>
-            <div style="margin-top: 6px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-              <code style="font-size: 0.72rem; color: #fff; background: rgba(0,0,0,0.45); padding: 3px 7px; border-radius: 6px;">xattr -cr /Applications/BestCine.app</code>
-              <button type="button" onclick="navigator.clipboard && navigator.clipboard.writeText('xattr -cr /Applications/BestCine.app'); this.textContent='Copiado!'; setTimeout(() => this.textContent='Copiar', 1600);" style="cursor: pointer; border: 1px solid rgba(96, 165, 250, 0.45); background: rgba(59, 130, 246, 0.22); color: #dbeafe; border-radius: 6px; padding: 2px 8px; font-size: 0.72rem; font-weight: 700;">Copiar</button>
-            </div>
-          </details>
-        </div>
-        <div class="spacer"></div>
-        <a id="dl-mac-arm64" class="btn shimmer-btn" href="https://github.com/BestCine/BestCine/releases/download/v1.1.18/BestCine-macOS-arm64-1.1.18.dmg">
-          ⬇️ Baixar para Mac Apple Silicon (.dmg)
-        </a>
-        <div class="sub-link">
-          Mac mais antigo (Intel)?
-          <a id="dl-mac-x64" href="https://github.com/BestCine/BestCine/releases/download/v1.1.18/BestCine-macOS-x86_64-1.1.18.dmg">Baixar macOS Intel (.dmg)</a>
-        </div>
-      </section>
-
-      <!-- 3C. LINUX -->
-      <section class="card glass-panel">
-        <div class="card-top">
-          <div class="icon-badge green">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
-          </div>
-          <div>
-            <div class="font-display card-title">Linux (x86_64)</div>
-            <div class="card-sub">Ubuntu, Fedora, Arch, Debian, SteamOS…</div>
-          </div>
-        </div>
-        <p class="desc">
-          Pacote universal <b>AppImage</b> portátil: basta marcar como executável e abrir sem precisar instalar dependências extras.
-        </p>
-        <div class="spacer"></div>
-        <a id="dl-linux" class="btn green shimmer-btn" href="https://github.com/BestCine/BestCine/releases/download/v1.1.18/BestCine-Linux-x86_64-1.1.18.AppImage">
-          ⬇️ Baixar para Linux (.AppImage)
-        </a>
-        <div class="sub-link">Compatível com todas as distribuições Linux 64-bit.</div>
-      </section>
-
-      <!-- 3D. IOS -->
-      <section class="card glass-panel" id="card-ios">
-        <div class="card-top">
-          <div class="icon-badge violet">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-          </div>
-          <div>
-            <div class="font-display card-title">iOS (iPhone &amp; iPad)</div>
-            <div class="card-sub">Pacote IPA oficial para sideload</div>
-          </div>
-        </div>
-        <p class="desc">
-          Instale no iPhone ou iPad via <b>Sideloadly</b> (mais fácil pelo PC), <b>SideStore</b>, <b>AltStore Classic</b> (via AltServer no PC) ou <b>TrollStore</b>.
-        </p>
-        <div class="spacer"></div>
-        <a id="dl-ios" class="btn violet shimmer-btn" href="https://github.com/BestCine/BestCine/releases/download/v1.1.18/BestCine-iOS-1.1.18.ipa">
-          ⬇️ Baixar para iOS (.ipa)
-        </a>
-        <div class="sub-link" style="margin-top: 10px; line-height: 1.7;">
-          Fonte SideStore / AltStore Classic:
-          <a href="sidestore://source?url=https://bestcine.github.io/altstore.json" style="color: #a78bfa; text-decoration: underline; font-weight: 600;">Abrir no SideStore</a>
-          &nbsp;•&nbsp;
-          <a href="altstore://source?url=https://bestcine.github.io/altstore.json" style="color: #a78bfa; text-decoration: underline; font-weight: 600;">Abrir no AltStore Classic</a>
-          &nbsp;•&nbsp;
-          <a href="https://bestcine.github.io/altstore.json" target="_blank" rel="noopener" style="color: #93c5fd; text-decoration: underline;">altstore.json</a>
-        </div>
-        <div class="sub-link" style="opacity: 0.85;">⚠️ Não compatível com <b>AltStore PAL</b> (exige notarização Apple) — use SideStore, AltStore Classic ou Sideloadly. Requer iOS / iPadOS 16.1+.</div>
-      </section>
-
-      <!-- 4. SAMSUNG TIZEN -->
-      <section class="card glass-panel full">
-        <div class="card-top">
-          <div class="icon-badge">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/></svg>
-          </div>
-          <div>
-            <div class="font-display card-title">Smart TV Samsung (Sistema Tizen)</div>
-            <div class="card-sub">Envie o arquivo escolhido para a TV usando o Apps2Samsung</div>
-          </div>
-        </div>
-        <div class="alert danger">
-          ⚠️ ATENÇÃO: NÃO olhe o ano em que você comprou a TV! Veja as <b>LETRAS DO MODELO</b> na etiqueta atrás da TV (ou <i>Configurações › Suporte › Sobre esta TV</i>). Exemplo: <code>UN55<b>AU</b>8000</code> → clique em <b>AU</b>:
-        </div>
-        <div class="samsung-grid">
-          <a id="dl-sam-40" class="sam-tile" href="https://github.com/BestCine/BestCine-TV/releases/download/v1.1.17/BestCineTV-1.1.17-NuvioTpk40.tpk">
-            <span class="sam-title">⬇️ Modelos NU / RU / TU</span>
-            <span class="sam-models">Ex.: NU7100, RU7100, TU7000, TU8000</span>
-            <span class="sam-meta">Tizen 4.0 – 5.5 · Linha 2018–2020</span>
-          </a>
-          <a id="dl-sam-60" class="sam-tile" href="https://github.com/BestCine/BestCine-TV/releases/download/v1.1.17/BestCineTV-1.1.17-NuvioTpk60.tpk">
-            <span class="sam-title">⬇️ Modelos AU / Q60A–Q80A</span>
-            <span class="sam-models">Ex.: AU7700, AU8000, Q60A, Q70A</span>
-            <span class="sam-meta">Tizen 6.0 · Linha 2021</span>
-          </a>
-          <a id="dl-sam-65" class="sam-tile" href="https://github.com/BestCine/BestCine-TV/releases/download/v1.1.17/BestCineTV-1.1.17-NuvioTpk65.tpk">
-            <span class="sam-title">⬇️ Modelos BU / CU / Q60B–C</span>
-            <span class="sam-models">Ex.: BU8000, CU7700, CU8000 (Tizen de fábrica)</span>
-            <span class="sam-meta">Tizen 6.5 – 7.0 · Linha 2022–2023</span>
-          </a>
-          <a id="dl-sam-80" class="sam-tile" href="https://github.com/BestCine/BestCine-TV/releases/download/v1.1.17/BestCineTV-1.1.17-NuvioTpk.tpk">
-            <span class="sam-title">⬇️ Modelos DU / U / 2024+ e CU atualizada</span>
-            <span class="sam-models">Ex.: DU7700, DU8000, U8500F, Q60D, S90D ou CU no Tizen 8–9</span>
-            <span class="sam-meta">Tizen 8.0 – 9.0 · One UI / Linha 2024+</span>
-          </a>
-        </div>
-        <div class="sub-link">
-          Instale com o <a href="https://github.com/Apps2Samsung/Apps2Samsung" target="_blank" rel="noopener">Apps2Samsung</a> ·
-          TV <b>CU (2023)</b> atualizada para Tizen 8/9? Baixe <b>Tizen 8.0 – 9.0</b> acima ·
-          Se aparecer <code>TypeLoadException</code> ou <code>MissingMethodException</code>, siga o <code>tizen=X.X</code> exibido na tela ·
-          <a id="dl-sam-wgt" href="https://github.com/BestCine/BestCine-TV/releases/download/v1.1.17/BestCineTV-1.1.17-tizen.wgt">Alternativa WebAssembly (.wgt)</a>
-        </div>
-      </section>
-
-      <!-- 5. LG WEBOS -->
-      <section class="card glass-panel full">
-        <div class="card-top">
-          <div class="icon-badge rose">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><circle cx="12" cy="11" r="3"/><line x1="8" y1="21" x2="16" y2="21"/></svg>
-          </div>
-          <div>
-            <div class="font-display card-title">Smart TV LG (Sistema webOS 3+)</div>
-            <div class="card-sub">Recomendado: instalar pelo Homebrew Channel para atualizar sozinho</div>
-          </div>
-        </div>
-        <p class="desc">
-          <strong>Jeito mais fácil (Homebrew Channel):</strong> abra o Homebrew Channel na TV LG › <em>Settings › Repositories</em> › adicione o link abaixo e instale o <strong>BestCine TV</strong>:
-        </p>
-        <div class="copy-box">
-          <span class="copy-url" id="lg-repo-url">https://github.com/BestCine/BestCine-TV/releases/latest/download/repo.json</span>
-          <button type="button" class="copy-btn" id="copy-lg-btn">📋 Copiar link</button>
-        </div>
-        <div class="lg-grid">
-          <a id="dl-lg-ipk" class="btn shimmer-btn" href="https://github.com/BestCine/BestCine-TV/releases/download/v1.1.17/com.bestcine.tv_1.1.17_arm.ipk">
-            ⬇️ Baixar para LG webOS (.ipk)
-          </a>
-          <a id="dl-lg-hc" class="btn ghost" href="https://github.com/BestCine/BestCine-TV/releases/download/v1.1.17/com.bestcine.tv_1.1.17_arm-highcache.ipk">
-            ⬇️ LG webOS High-Cache (TVs com 2 GB+ RAM)
-          </a>
-        </div>
-      </section>
-
-      <!-- 6. ROKU TV -->
-      <section class="card glass-panel full" id="card-roku">
-        <div class="card-top">
-          <div class="icon-badge violet">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><polygon points="10 8.5 15 11 10 13.5 10 8.5" fill="currentColor" stroke="none"/></svg>
-          </div>
-          <div>
-            <div class="font-display card-title">Roku TV · Roku Express · Roku Stick</div>
-            <div class="card-sub">TVs Philco, AOC, Semp, TCL, Britânia, Multi com sistema Roku e aparelhos Roku</div>
-          </div>
-        </div>
-        <p class="desc">
-          Aplicativo dedicado para <strong>Roku OS</strong> desenvolvido em parceria pela comunidade open-source.
-          Para instalar ou atualizar: ative o <b>Modo Desenvolvedor</b> na TV, acesse <code>http://IP-DA-TV</code> no navegador do celular ou PC (na mesma rede Wi-Fi), envie o arquivo <code>.zip</code> em <b>Upload</b> e clique em <b>Install</b> ou <b>Replace</b>.
-        </p>
-        <div class="lg-grid">
-          <a id="dl-roku-zip" class="btn violet shimmer-btn" href="https://github.com/Killerman47/Bestcine-tv-roku/releases/latest/download/bestcine-roku-tv.zip">
-            ⬇️ Baixar para Roku TV (.zip)
-          </a>
-          <a class="btn ghost" href="https://github.com/Killerman47/Bestcine-tv-roku/releases/latest" target="_blank" rel="noopener noreferrer">
-            📋 Ver Novidades e Releases (GitHub)
-          </a>
-        </div>
-        <div class="sub-link">
-          <span id="roku-ver">Sempre baixa a versão mais recente</span> ·
-          Projeto open-source (GPL-3.0) por <a href="https://github.com/Killerman47/Bestcine-tv-roku" target="_blank" rel="noopener noreferrer">Killerman47/Bestcine-tv-roku</a>
-        </div>
-      </section>
-    </div>
+      </div>
+    </section>
 
     <section class="howto glass-panel">
-      <h2 class="font-display">🔐 Como entrar na sua conta após instalar</h2>
+      <h2 class="font-display">🧩 Como continuar usando o BestCine como addon</h2>
       <div class="steps">
-        <div class="step"><span class="step-num">1</span>Abra o <b>BestCine</b> no seu PC, celular ou Smart TV.</div>
-        <div class="step"><span class="step-num">2</span>Na TV, aponte a câmera do celular para o <b>QR Code</b> na tela e toque em <b>Autorizar TV</b>.</div>
-        <div class="step"><span class="step-num">3</span><b>Pronto!</b> Sua conta, preferências e perfis sincronizam automaticamente.</div>
+        <div class="step"><span class="step-num">1</span>Acesse <b>bestcine.dpdns.org/configure</b> e entre com sua conta Google.</div>
+        <div class="step"><span class="step-num">2</span>Escolha seus catálogos, qualidades e categorias de TV no painel.</div>
+        <div class="step"><span class="step-num">3</span>Clique em <b>Instalar no Stremio com 1 Clique</b> ou copie seu link de manifesto.</div>
       </div>
     </section>
 
     <section class="howto glass-panel" id="creditos" style="margin-top:18px;">
       <h2 class="font-display">🙏 Créditos Open-Source e Licença (GPL-3.0)</h2>
       <p class="desc" style="margin-bottom:14px;">
-        Os aplicativos <b>BestCine</b>, <b>BestCine TV</b> e <b>BestCine TV Roku</b> são projetos independentes, gratuitos e de código aberto distribuídos sob a licença
+        Os repositórios arquivados <b>BestCine</b> e <b>BestCine TV</b> foram construídos como forks gratuitos e open-source sob a licença
         <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>GNU General Public License v3.0 (GPL-3.0)</b></a>,
-        construídos com base no excelente trabalho da comunidade open-source abaixo:
+        com créditos aos projetos base da comunidade:
       </p>
       <div class="steps">
         <div class="step">
-          <strong style="color:#fff;display:block;margin-bottom:6px;">💻 BestCine (PC, Mac, Linux, Android &amp; iOS)</strong>
-          Baseado no projeto open-source
-          <a href="https://github.com/NuvioMedia" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Nuvio (NuvioMedia)</b></a>
+          <strong style="color:#fff;display:block;margin-bottom:6px;">💻 BestCine (PC &amp; Mobile — Descontinuado)</strong>
+          Baseado em <a href="https://github.com/NuvioMedia" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Nuvio (NuvioMedia)</b></a>
           (<a href="https://github.com/NuvioMedia/NuvioDesktop" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">NuvioDesktop</a> /
-          <a href="https://github.com/NuvioMedia/NuvioMobile" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">NuvioMobile</a>).
-          Créditos ao autor <a href="https://github.com/Tapframe" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Tapframe</b></a> e a todos os contribuidores da comunidade NuvioMedia.
+          <a href="https://github.com/NuvioMedia/NuvioMobile" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">NuvioMobile</a>),
+          com créditos a <a href="https://github.com/Tapframe" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Tapframe</b></a>.
         </div>
         <div class="step">
-          <strong style="color:#fff;display:block;margin-bottom:6px;">📺 BestCine TV (LG webOS, Samsung Tizen, Android TV &amp; Fire TV)</strong>
-          Baseado no projeto open-source em C / SDL2 / OpenGL ES 2
-          <a href="https://github.com/iqui27/nuvio-native-legacy" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>iqui27/nuvio-native-legacy</b></a>
+          <strong style="color:#fff;display:block;margin-bottom:6px;">📺 BestCine TV (Smart TVs — Descontinuado)</strong>
+          Baseado em <a href="https://github.com/iqui27/nuvio-native-legacy" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>iqui27/nuvio-native-legacy</b></a>
           e nos conceitos visuais de <a href="https://github.com/NuvioMedia" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>NuvioMedia</b></a> /
           <a href="https://github.com/Tapframe" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Tapframe</b></a>.
         </div>
-        <div class="step">
-          <strong style="color:#fff;display:block;margin-bottom:6px;">🟣 BestCine TV Roku (Roku TV, Express &amp; Stick)</strong>
-          Desenvolvido e mantido em parceria por
-          <a href="https://github.com/Killerman47" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Killerman47</b></a>
-          no repositório open-source (GPL-3.0)
-          <a href="https://github.com/Killerman47/Bestcine-tv-roku" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Killerman47/Bestcine-tv-roku</b></a>.
-        </div>
-        <div class="step">
-          <strong style="color:#fff;display:block;margin-bottom:6px;">🛠️ Bibliotecas e Tecnologias</strong>
-          <a href="https://mpv.io/" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">libmpv / mpv</a>,
-          <a href="https://ffmpeg.org/" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">FFmpeg</a> (LGPL 2.1+),
-          <a href="https://github.com/androidx/media" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">AndroidX Media3 (ExoPlayer)</a>,
-          <a href="https://www.libsdl.org/" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">SDL2</a>,
-          <a href="https://www.jetbrains.com/compose-multiplatform/" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">Compose Multiplatform</a> e
-          <a href="https://lucide.dev/" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">Lucide Icons</a> (ISC).
-        </div>
       </div>
-      <p style="margin-top:14px;font-size:0.8rem;color:#94a3b8;line-height:1.55;">
-        <b>Transparência e Aviso Legal:</b> o código-fonte completo dos aplicativos permanece público sob GPL-3.0 em
-        <a href="https://github.com/BestCine/BestCine" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">BestCine/BestCine</a>,
-        <a href="https://github.com/BestCine/BestCine-TV" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">BestCine/BestCine-TV</a> e
-        <a href="https://github.com/Killerman47/Bestcine-tv-roku" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">Killerman47/Bestcine-tv-roku</a> (parceiro Roku TV).
-        Estes aplicativos atuam exclusivamente como players/clientes multimídia configuráveis pelo usuário e não hospedam, armazenam ou distribuem qualquer conteúdo de mídia.
-        Projeto independente, sem afiliação com <b>iqui27</b>, <b>NuvioMedia</b>, <b>Tapframe</b>, LG, Samsung, Roku, Apple ou Google.
-      </p>
     </section>
   </main>
 
   <footer>
     <p>
-      <strong class="font-display" style="color:#fff;letter-spacing:0.05em;">BESTCINE</strong> · Software livre (GPL-3.0) ·
-      <a href="https://github.com/BestCine/BestCine" target="_blank" rel="noopener">GitHub PC/Mobile</a> ·
-      <a href="https://github.com/BestCine/BestCine-TV" target="_blank" rel="noopener">GitHub Smart TVs</a> ·
-      <a href="https://github.com/Killerman47/Bestcine-tv-roku" target="_blank" rel="noopener">GitHub Roku TV</a> ·
+      <strong class="font-display" style="color:#fff;letter-spacing:0.05em;">BESTCINE</strong> · Aplicativos Descontinuados ·
+      <a href="https://bestcine.dpdns.org/configure" target="_blank" rel="noopener noreferrer">Painel do Addon</a> ·
       <a href="#creditos">Créditos Open-Source</a> ·
-      <a href="https://dsc.gg/bestcine" target="_blank" rel="noopener">Discord Oficial</a>
-    </p>
-    <p style="margin-top:6px;font-size:0.76rem;color:#64748b;">
-      Créditos upstream e parceiros:
-      <a href="https://github.com/iqui27/nuvio-native-legacy" target="_blank" rel="noopener">iqui27/nuvio-native-legacy</a> ·
-      <a href="https://github.com/NuvioMedia" target="_blank" rel="noopener">NuvioMedia</a> ·
-      <a href="https://github.com/Tapframe" target="_blank" rel="noopener">Tapframe</a> ·
-      <a href="https://github.com/Killerman47/Bestcine-tv-roku" target="_blank" rel="noopener">Killerman47 (Roku TV)</a>
+      <a href="https://dsc.gg/bestcine" target="_blank" rel="noopener noreferrer">Discord Oficial</a>
     </p>
   </footer>
 
   <script>
-    // Toast + copiar link LG Homebrew Channel
-    var toastTimer = null;
-    document.getElementById('copy-lg-btn').addEventListener('click', function () {
-      var url = document.getElementById('lg-repo-url').textContent.trim();
-      var btn = this;
-      function done() {
-        btn.textContent = '✅ Copiado!';
-        var t = document.getElementById('toast');
-        t.classList.add('show');
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () {
-          t.classList.remove('show');
-          btn.textContent = '📋 Copiar link';
-        }, 2800);
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(done).catch(done);
-      } else {
-        done();
-      }
-    });
-
-    // Atualiza todos os links automaticamente para a última Release do GitHub
-    (function () {
-      function setHref(id, assets, testFn) {
-        var el = document.getElementById(id);
-        if (!el || !assets) return;
-        for (var i = 0; i < assets.length; i++) {
-          if (testFn(assets[i].name)) {
-            el.href = assets[i].browser_download_url;
-            return;
-          }
-        }
-      }
-
-      function fetchRelease(primaryUrl, fallbackUrl) {
-        return fetch(primaryUrl)
-          .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
-          .catch(function () {
-            return fetch(fallbackUrl).then(function (r) { return r.ok ? r.json() : null; });
-          });
-      }
-
-      fetchRelease('./latest-bestcine.json', 'https://api.github.com/repos/BestCine/BestCine/releases/latest')
-        .then(function (rel) {
-          if (!rel || !rel.assets) return;
-          if (rel.tag_name) {
-            var badge = document.getElementById('ver-badge');
-            if (badge) badge.innerHTML = '<span class="pulse-dot"></span><span>Versão ' + rel.tag_name + '</span>';
-          }
-          setHref('dl-win', rel.assets, function (n) { return /BestCine-Windows-x64-.*\.msi$/i.test(n); });
-          var hasMobArm64 = false;
-          for (var m = 0; m < rel.assets.length; m++) {
-            if (/BestCine-Android-arm64-v8a-.*\.apk$/i.test(rel.assets[m].name)) {
-              hasMobArm64 = true;
-              break;
-            }
-          }
-          if (hasMobArm64) {
-            setHref('dl-mob-arm64', rel.assets, function (n) { return /BestCine-Android-arm64-v8a-.*\.apk$/i.test(n); });
-            setHref('dl-mob-univ', rel.assets, function (n) { return /BestCine-Android-universal-.*\.apk$/i.test(n); });
-          } else {
-            setHref('dl-mob-arm64', rel.assets, function (n) { return /BestCine-Android-universal-.*\.apk$/i.test(n); });
-            var mobSub = document.getElementById('dl-mob-univ');
-            if (mobSub && mobSub.parentElement) {
-              mobSub.parentElement.innerHTML = 'APK único universal (32 e 64 bits) · Android 8+';
-            }
-          }
-          setHref('dl-mac-arm64', rel.assets, function (n) { return /BestCine-macOS-arm64-.*\.dmg$/i.test(n); });
-          setHref('dl-mac-x64', rel.assets, function (n) { return /BestCine-macOS-x86_64-.*\.dmg$/i.test(n); });
-          setHref('dl-linux', rel.assets, function (n) { return /BestCine-Linux-x86_64-.*\.AppImage$/i.test(n); });
-          for (var j = 0; j < rel.assets.length; j++) {
-            if (/BestCine-iOS-.*\.ipa$/i.test(rel.assets[j].name)) {
-              var iosEl = document.getElementById('dl-ios');
-              var iosCard = document.getElementById('card-ios');
-              if (iosEl) iosEl.href = rel.assets[j].browser_download_url;
-              if (iosCard) iosCard.style.display = '';
-              break;
-            }
-          }
-        })
-        .catch(function () {});
-
-      fetchRelease('./latest-bestcine-tv.json', 'https://api.github.com/repos/BestCine/BestCine-TV/releases/latest')
-        .then(function (rel) {
-          if (!rel || !rel.assets) return;
-          var hasUniv = false;
-          for (var k = 0; k < rel.assets.length; k++) {
-            if (/android-lite-universal\.apk$/i.test(rel.assets[k].name)) {
-              hasUniv = true;
-              break;
-            }
-          }
-          if (hasUniv) {
-            setHref('dl-tv-armv7', rel.assets, function (n) { return /android-lite-universal\.apk$/i.test(n); });
-          } else {
-            setHref('dl-tv-armv7', rel.assets, function (n) { return /android-lite-armv7\.apk$/i.test(n); });
-          }
-          setHref('dl-sam-40', rel.assets, function (n) { return /NuvioTpk40\.tpk$/i.test(n); });
-          setHref('dl-sam-60', rel.assets, function (n) { return /NuvioTpk60\.tpk$/i.test(n); });
-          setHref('dl-sam-65', rel.assets, function (n) { return /NuvioTpk65\.tpk$/i.test(n); });
-          setHref('dl-sam-80', rel.assets, function (n) { return /NuvioTpk\.tpk$/i.test(n); });
-          setHref('dl-sam-wgt', rel.assets, function (n) { return /tizen\.wgt$/i.test(n); });
-          setHref('dl-lg-ipk', rel.assets, function (n) { return /_arm\.ipk$/i.test(n); });
-          setHref('dl-lg-hc', rel.assets, function (n) { return /_arm-highcache\.ipk$/i.test(n); });
-        })
-        .catch(function () {});
-
-      // Atualiza versão exibida e garante fallback caso bestcine-roku-tv.zip ainda não exista na release atual
-      fetch('https://api.github.com/repos/Killerman47/Bestcine-tv-roku/releases/latest')
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (rel) {
-          if (!rel) return;
-          if (rel.tag_name) {
-            var rv = document.getElementById('roku-ver');
-            if (rv) rv.textContent = 'Versão atual: ' + rel.tag_name;
-          }
-          if (!rel.assets || !rel.assets.length) return;
-          var hasFixed = false;
-          for (var rIdx = 0; rIdx < rel.assets.length; rIdx++) {
-            if (/^bestcine-roku-tv\.zip$/i.test(rel.assets[rIdx].name)) {
-              hasFixed = true;
-              break;
-            }
-          }
-          if (hasFixed) {
-            setHref('dl-roku-zip', rel.assets, function (n) { return /^bestcine-roku-tv\.zip$/i.test(n); });
-          } else {
-            setHref('dl-roku-zip', rel.assets, function (n) { return /\.zip$/i.test(n); });
-          }
-        })
-        .catch(function () {});
-    })();
-
-    // Constelação suave de partículas no fundo (mesma estética do site oficial BestCine)
+    // Constelação suave de partículas no fundo (estética oficial BestCine)
     (function () {
       var canvas = document.getElementById('particles-bg');
       if (!canvas || !canvas.getContext) return;
