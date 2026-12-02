@@ -22,6 +22,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.1.20",
+          "buildVersion": "130",
+          "date": "2026-12-02T20:08:36Z",
+          "localizedDescription": "BestCine v1.1.20 para iOS e iPadOS — melhorias de desempenho, estabilidade e interface no cliente de mídia open-source (GPL-3.0).",
+          "downloadURL": "https://github.com/BestCine/BestCine/releases/download/v1.1.20/BestCine-iOS-1.1.20.ipa",
+          "size": 74076772,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.1.19",
           "buildVersion": "129",
           "date": "2026-12-01T23:11:05Z",
@@ -41,10 +50,10 @@
   ],
   "news": [
     {
-      "title": "BestCine v1.1.19 disponível",
-      "identifier": "bestcine-release-1.1.19",
+      "title": "BestCine v1.1.20 disponível",
+      "identifier": "bestcine-release-1.1.20",
       "caption": "Atualização com melhorias de navegação, desempenho e estabilidade no iOS.",
-      "date": "2026-12-01T23:11:05Z",
+      "date": "2026-12-02T20:08:36Z",
       "tintColor": "#2563EB",
       "appID": "com.bestcine.app",
       "notify": false
