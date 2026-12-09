@@ -22,6 +22,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.1.24",
+          "buildVersion": "134",
+          "date": "2026-12-09T17:28:07Z",
+          "localizedDescription": "BestCine v1.1.24 para iOS e iPadOS — melhorias de desempenho, estabilidade e interface no cliente de mídia open-source (GPL-3.0).",
+          "downloadURL": "https://github.com/BestCine/BestCine/releases/download/v1.1.24/BestCine-iOS-1.1.24.ipa",
+          "size": 74287685,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.1.23",
           "buildVersion": "133",
           "date": "2026-12-08T18:06:57Z",
@@ -56,15 +65,6 @@
           "downloadURL": "https://github.com/BestCine/BestCine/releases/download/v1.1.20/BestCine-iOS-1.1.20.ipa",
           "size": 74076772,
           "minOSVersion": "16.1"
-        },
-        {
-          "version": "1.1.19",
-          "buildVersion": "129",
-          "date": "2026-12-01T23:11:05Z",
-          "localizedDescription": "BestCine v1.1.19 para iOS e iPadOS — melhorias de desempenho, estabilidade e interface no cliente de mídia open-source (GPL-3.0).",
-          "downloadURL": "https://github.com/BestCine/BestCine/releases/download/v1.1.19/BestCine-iOS-1.1.19.ipa",
-          "size": 74026527,
-          "minOSVersion": "16.1"
         }
       ],
       "appPermissions": {
@@ -77,10 +77,10 @@
   ],
   "news": [
     {
-      "title": "BestCine v1.1.23 disponível",
-      "identifier": "bestcine-release-1.1.23",
+      "title": "BestCine v1.1.24 disponível",
+      "identifier": "bestcine-release-1.1.24",
       "caption": "Atualização com melhorias de navegação, desempenho e estabilidade no iOS.",
-      "date": "2026-12-08T18:06:57Z",
+      "date": "2026-12-09T17:28:07Z",
       "tintColor": "#2563EB",
       "appID": "com.bestcine.app",
       "notify": false
