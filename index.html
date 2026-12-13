@@ -678,7 +678,7 @@
     <div class="toast-ico">✨</div>
     <div>
       <div style="font-weight:800;font-size:0.88rem;color:#fff;">Link Copiado com Sucesso!</div>
-      <div style="font-size:0.78rem;color:#94a3b8;">Cole em <strong>Settings › Repositories</strong> no Homebrew Channel da TV LG.</div>
+      <div id="toast-sub" style="font-size:0.78rem;color:#94a3b8;">Cole em <strong>Settings › Repositories</strong> no Homebrew Channel da TV LG.</div>
     </div>
   </div>
 
@@ -723,7 +723,7 @@
 
     <div class="rule-bar glass-panel-gold">
       <span class="rule-item">📱 <span><b>Celular / Tablet</b> usa toque na tela</span></span>
-      <span class="rule-item">📺 <span><b>Mi Box / TV Box / Fire TV / Google TV / Samsung / LG<!-- / Roku TV --></b> usa controle remoto</span></span>
+      <span class="rule-item">📺 <span><b>Mi Box / TV Box / Fire TV / Google TV / Samsung / LG / Roku TV</b> usa controle remoto</span></span>
     </div>
 
     <div class="grid">
@@ -963,7 +963,7 @@
         </div>
       </section>
 
-      <!-- 6. ROKU TV (temporariamente comentado enquanto o repositório está offline)
+      <!-- 6. ROKU TV (Loja Oficial Roku — canal não listado) -->
       <section class="card glass-panel full" id="card-roku">
         <div class="card-top">
           <div class="icon-badge violet">
@@ -974,25 +974,29 @@
             <div class="card-sub">TVs Philco, AOC, Semp, TCL, Britânia, Multi com sistema Roku e aparelhos Roku</div>
           </div>
         </div>
-        <p class="desc">
-          Aplicativo dedicado para <strong>Roku OS</strong> desenvolvido em parceria pela comunidade open-source.
-          Para instalar ou atualizar: ative o <b>Modo Desenvolvedor</b> na TV, acesse <code>http://IP-DA-TV</code> no navegador do celular ou PC (na mesma rede Wi-Fi), envie o arquivo <code>.zip</code> em <b>Upload</b> e clique em <b>Install</b> ou <b>Replace</b>.
-        </p>
+        <div class="alert success">
+          ✨ <b>Agora direto na Loja Oficial da Roku (sem Modo Desenvolvedor!):</b> por segurança, o canal é <b>não listado</b> e não aparece nas buscas do feed da TV — basta abrir o link oficial abaixo para adicionar direto à sua conta Roku.
+        </div>
+        <div class="steps" style="margin:12px 0 16px;">
+          <div class="step"><span class="step-num">1</span>Clique em <b>Adicionar BestCine na Loja Roku</b> abaixo e faça login com a <b>mesma conta Roku</b> conectada na sua TV.</div>
+          <div class="step"><span class="step-num">2</span>Na tela oficial da Roku, confirme adicionar o canal <code>bestcine</code> (<b>Sim, adicionar canal</b> / <b>Yes, add channel</b>).</div>
+          <div class="step"><span class="step-num">3</span>Na sua Roku TV, vá em <b>Configurações › Sistema › Atualização do sistema › Verificar agora</b> — o <b>BestCine</b> aparecerá direto na tela inicial!</div>
+        </div>
         <div class="lg-grid">
-          <a id="dl-roku-zip" class="btn violet shimmer-btn" href="https://github.com/Rokutv-best/Bestcine-tv-roku/releases/latest/download/bestcine-roku-tv.zip">
-            ⬇️ Baixar para Roku TV (.zip)
+          <a id="dl-roku-store" class="btn violet shimmer-btn" href="https://my.roku.com/account/add?channel=bestcine" target="_blank" rel="noopener noreferrer">
+            🟣 Adicionar BestCine na Loja Roku
           </a>
-          <a class="btn ghost" href="https://github.com/Rokutv-best/Bestcine-tv-roku/releases/latest" target="_blank" rel="noopener noreferrer">
-            📋 Ver Novidades e Releases (GitHub)
-          </a>
+          <button type="button" id="copy-roku-btn" class="btn ghost" style="font-family:inherit;">
+            📋 Copiar link da Loja Roku
+          </button>
         </div>
         <div class="sub-link">
-          <span id="roku-ver">Sempre baixa a versão mais recente</span> ·
-          Projeto open-source (GPL-3.0) por <a href="https://github.com/Killerman47" target="_blank" rel="noopener noreferrer">Killerman47</a> ·
-          <a href="https://github.com/Rokutv-best/Bestcine-tv-roku" target="_blank" rel="noopener noreferrer">Rokutv-best/Bestcine-tv-roku</a>
+          Link oficial: <a href="https://my.roku.com/account/add?channel=bestcine" target="_blank" rel="noopener noreferrer">my.roku.com/account/add?channel=bestcine</a> ·
+          Código do canal: <code>bestcine</code> ·
+          Atualiza automaticamente pela Roku ·
+          Parceria por <a href="https://github.com/Killerman47" target="_blank" rel="noopener noreferrer">Killerman47</a>
         </div>
       </section>
-      -->
     </div>
 
     <section class="howto glass-panel">
@@ -1007,7 +1011,7 @@
     <section class="howto glass-panel" id="creditos" style="margin-top:18px;">
       <h2 class="font-display">🙏 Créditos Open-Source e Licença (GPL-3.0)</h2>
       <p class="desc" style="margin-bottom:14px;">
-        Os aplicativos <b>BestCine</b> e <b>BestCine TV</b><!-- e <b>BestCine TV Roku</b> --> são projetos independentes, gratuitos e de código aberto distribuídos sob a licença
+        Os aplicativos <b>BestCine</b>, <b>BestCine TV</b> e <b>BestCine TV Roku</b> são projetos independentes, gratuitos e de código aberto distribuídos sob a licença
         <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>GNU General Public License v3.0 (GPL-3.0)</b></a>,
         construídos com base no excelente trabalho da comunidade open-source abaixo:
       </p>
@@ -1027,15 +1031,13 @@
           e nos conceitos visuais de <a href="https://github.com/NuvioMedia" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>NuvioMedia</b></a> /
           <a href="https://github.com/Tapframe" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Tapframe</b></a>.
         </div>
-        <!-- ROKU TV (temporariamente comentado enquanto o repositório está offline)
         <div class="step">
           <strong style="color:#fff;display:block;margin-bottom:6px;">🟣 BestCine TV Roku (Roku TV, Express &amp; Stick)</strong>
           Desenvolvido e mantido em parceria por
-          <a href="https://github.com/Killerman47" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Killerman47</b></a>
-          no repositório open-source (GPL-3.0)
-          <a href="https://github.com/Rokutv-best/Bestcine-tv-roku" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Rokutv-best/Bestcine-tv-roku</b></a>.
+          <a href="https://github.com/Killerman47" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;"><b>Killerman47</b></a>,
+          disponível via canal não listado na
+          <a href="https://my.roku.com/account/add?channel=bestcine" target="_blank" rel="noopener noreferrer" style="color:#a78bfa;"><b>Loja Oficial da Roku</b></a>.
         </div>
-        -->
         <div class="step">
           <strong style="color:#fff;display:block;margin-bottom:6px;">🍏 Guia Ilustrado de Instalação iOS (AltStore + Renovação Automática)</strong>
           Tutorial passo a passo em português criado por
@@ -1077,26 +1079,32 @@
       <a href="https://github.com/iqui27/nuvio-native-legacy" target="_blank" rel="noopener">iqui27/nuvio-native-legacy</a> ·
       <a href="https://github.com/NuvioMedia" target="_blank" rel="noopener">NuvioMedia</a> ·
       <a href="https://github.com/Tapframe" target="_blank" rel="noopener">Tapframe</a> ·
-      <!-- <a href="https://github.com/Killerman47" target="_blank" rel="noopener">Killerman47 (Roku TV)</a> · -->
+      <a href="https://github.com/Killerman47" target="_blank" rel="noopener">Killerman47 (Roku TV)</a> ·
       <a href="https://discord.com/users/286570532533567488" target="_blank" rel="noopener">Noé / @noe2826 (Guia iOS)</a>
     </p>
   </footer>
 
   <script>
-    // Toast + copiar link LG Homebrew Channel
+    // Toast + copiar links (LG Homebrew Channel e Loja Roku)
     var toastTimer = null;
+    function showCopyToast(btn, resetLabel, subHtml) {
+      btn.textContent = '✅ Copiado!';
+      var sub = document.getElementById('toast-sub');
+      if (sub) sub.innerHTML = subHtml;
+      var t = document.getElementById('toast');
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        t.classList.remove('show');
+        btn.textContent = resetLabel;
+      }, 2800);
+    }
+
     document.getElementById('copy-lg-btn').addEventListener('click', function () {
       var url = document.getElementById('lg-repo-url').textContent.trim();
       var btn = this;
       function done() {
-        btn.textContent = '✅ Copiado!';
-        var t = document.getElementById('toast');
-        t.classList.add('show');
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () {
-          t.classList.remove('show');
-          btn.textContent = '📋 Copiar link';
-        }, 2800);
+        showCopyToast(btn, '📋 Copiar link', 'Cole em <strong>Settings › Repositories</strong> no Homebrew Channel da TV LG.');
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(url).then(done).catch(done);
@@ -1104,6 +1112,22 @@
         done();
       }
     });
+
+    var copyRokuBtn = document.getElementById('copy-roku-btn');
+    if (copyRokuBtn) {
+      copyRokuBtn.addEventListener('click', function () {
+        var url = 'https://my.roku.com/account/add?channel=bestcine';
+        var btn = this;
+        function done() {
+          showCopyToast(btn, '📋 Copiar link da Loja Roku', 'Abra no navegador logado na <strong>mesma conta Roku</strong> da sua TV.');
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(done).catch(done);
+        } else {
+          done();
+        }
+      });
+    }
 
     // Atualiza todos os links automaticamente para a última Release do GitHub
     (function () {
