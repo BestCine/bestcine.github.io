@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sessão em grupo — BestCine</title>
+  <meta name="description" content="Entre em uma sessão em grupo sincronizada no aplicativo open-source BestCine." />
+  <meta property="og:title" content="Convite para Sessão em grupo — BestCine" />
+  <meta property="og:description" content="Toque para abrir o aplicativo BestCine e entrar na sessão sincronizada com seus amigos." />
+  <meta property="og:image" content="https://bestcine.github.io/logo.png" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="icon" type="image/png" href="../logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --brand-blue: #2563eb;
+      --brand-electric: #3b82f6;
+      --brand-sky: #60a5fa;
+      --bg-deep: #03050a;
+      --text: #f3f4f6;
+      --muted: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(16, 36, 77, 0.58) 0%, transparent 62%),
+        radial-gradient(circle at 85% 22%, rgba(37, 99, 235, 0.16) 0%, transparent 55%),
+        var(--bg-deep);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .grid-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 460px;
+      background: linear-gradient(135deg, rgba(10, 18, 36, 0.92) 0%, rgba(4, 7, 16, 0.96) 100%);
+      backdrop-filter: blur(28px);
+      -webkit-backdrop-filter: blur(28px);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-radius: 24px;
+      padding: 32px 26px;
+      box-shadow: 0 0 50px -12px rgba(37, 99, 235, 0.24), 0 25px 50px -12px rgba(0, 0, 0, 0.85);
+      text-align: center;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+    }
+
+    .brand span {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 35%, #60a5fa 75%, #2563eb 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(37, 99, 235, 0.16);
+      border: 1px solid rgba(96, 165, 250, 0.32);
+      color: var(--brand-sky);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+
+    .code-slots {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .code-slot {
+      height: 56px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(96, 165, 250, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #ffffff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn {
+      width: 100%;
+      min-height: 48px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active { transform: scale(0.985); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--brand-electric), var(--brand-blue));
+      color: #ffffff;
+      box-shadow: 0 10px 24px -8px rgba(37, 99, 235, 0.65);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, var(--brand-sky), var(--brand-electric));
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.12);
+      color: var(--text);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.11);
+      border-color: rgba(96, 165, 250, 0.4);
+    }
+
+    .hint {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.5;
+    }
+
+    .hint strong { color: #e2e8f0; }
+
+    .download-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--brand-sky);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .download-link:hover { text-decoration: underline; }
+
+    .status {
+      margin-top: 10px;
+      min-height: 20px;
+      font-size: 0.83rem;
+      color: #4ade80;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-overlay"></div>
+  <main class="card">
+    <a class="brand" href="../">
+      <img src="../logo.png" alt="BestCine" />
+      <span>BESTCINE</span>
+    </a>
+
+    <div><span class="pill">Sessão em grupo</span></div>
+    <h1 id="headline">Entrar na sessão em grupo</h1>
+    <p class="subtitle" id="subtitle">
+      Abrindo o aplicativo BestCine automaticamente com o código da sala.
+    </p>
+
+    <div class="code-slots" id="codeSlots" aria-label="Código da sessão"></div>
+
+    <div class="actions">
+      <a class="btn btn-primary" id="openAppBtn" href="bestcine://party">Abrir no BestCine</a>
+      <button class="btn btn-secondary" id="copyCodeBtn" type="button">Copiar código</button>
+    </div>
+
+    <div class="status" id="statusMsg" role="status" aria-live="polite"></div>
+
+    <div class="hint">
+      Se o aplicativo não abrir automaticamente, abra o <strong>BestCine</strong>, vá em
+      <strong>Configurações → Sessão em grupo</strong> e digite o código acima.
+      <br />
+      <a class="download-link" href="../">Ainda não tem o BestCine? Baixar aplicativo oficial →</a>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+
+      function normalizeCode(raw) {
+        var upper = String(raw || "").toUpperCase();
+        var out = "";
+        for (var i = 0; i < upper.length; i++) {
+          if (ALPHABET.indexOf(upper[i]) !== -1) out += upper[i];
+        }
+        return out.slice(0, 6);
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var pathParts = window.location.pathname.split("/").filter(Boolean);
+      var fromPath = pathParts.length >= 2 ? pathParts[pathParts.length - 1] : "";
+      var rawCode = params.get("code") || params.get("c") || window.location.hash.replace(/^#/, "") || fromPath;
+      var code = normalizeCode(rawCode);
+
+      var slotsEl = document.getElementById("codeSlots");
+      var openBtn = document.getElementById("openAppBtn");
+      var copyBtn = document.getElementById("copyCodeBtn");
+      var statusEl = document.getElementById("statusMsg");
+      var subtitleEl = document.getElementById("subtitle");
+
+      if (code.length === 6) {
+        var formatted = code.slice(0, 3) + " " + code.slice(3);
+        document.title = "Sessão " + formatted + " — BestCine";
+        for (var j = 0; j < 6; j++) {
+          var slot = document.createElement("div");
+          slot.className = "code-slot";
+          slot.textContent = code[j];
+          slotsEl.appendChild(slot);
+        }
+
+        var deepLink = "bestcine://party/" + code;
+        openBtn.setAttribute("href", deepLink);
+
+        copyBtn.addEventListener("click", function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(function () {
+              statusEl.textContent = "Código " + formatted + " copiado!";
+            }).catch(function () {
+              statusEl.textContent = "Código: " + formatted;
+            });
+          } else {
+            statusEl.textContent = "Código: " + formatted;
+          }
+        });
+
+        // Tenta abrir o app automaticamente assim que a página carrega
+        setTimeout(function () {
+          window.location.href = deepLink;
+        }, 250);
+      } else {
+        slotsEl.style.display = "none";
+        copyBtn.style.display = "none";
+        openBtn.setAttribute("href", "bestcine://party");
+        subtitleEl.textContent = "Nenhum código de sessão válido foi informado no link. Abra o BestCine e insira o código compartilhado pelo anfitrião.";
+      }
+    })();
+  </script>
+</body>
+</html>
