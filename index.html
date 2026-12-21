@@ -846,13 +846,16 @@
           </div>
         </div>
         <p class="desc">
-          Pacote universal <b>AppImage</b> portátil: basta marcar como executável e abrir sem precisar instalar dependências extras.
+          Disponível como <b>AppImage</b> portátil (com <code>libmpv</code> embutido) ou pacote oficial <b>Flatpak</b> autossuficiente para todas as distribuições 64-bit.
         </p>
         <div class="spacer"></div>
-        <a id="dl-linux" class="btn green shimmer-btn" href="https://github.com/BestCine/BestCine/releases/download/v1.1.33/BestCine-Linux-x86_64-1.1.33.AppImage">
+        <a id="dl-linux" class="btn green shimmer-btn" href="https://github.com/BestCine/BestCine/releases/download/v1.1.34/BestCine-Linux-x86_64-1.1.34.AppImage">
           ⬇️ Baixar para Linux (.AppImage)
         </a>
-        <div class="sub-link">Compatível com todas as distribuições Linux 64-bit.</div>
+        <div class="sub-link">
+          Prefere Flatpak (Fedora, SteamOS, Mint…)?
+          <a id="dl-linux-flatpak" href="https://github.com/BestCine/BestCine/releases/download/v1.1.34/BestCine-Linux-x86_64-1.1.34.flatpak">Baixar pacote oficial (.flatpak)</a>
+        </div>
       </section>
 
       <!-- 3D. IOS -->
@@ -1178,6 +1181,7 @@
           setHref('dl-mac-arm64', rel.assets, function (n) { return /BestCine-macOS-arm64-.*\.dmg$/i.test(n); });
           setHref('dl-mac-x64', rel.assets, function (n) { return /BestCine-macOS-x86_64-.*\.dmg$/i.test(n); });
           setHref('dl-linux', rel.assets, function (n) { return /BestCine-Linux-x86_64-.*\.AppImage$/i.test(n); });
+          setHref('dl-linux-flatpak', rel.assets, function (n) { return /BestCine-Linux-x86_64-.*\.flatpak$/i.test(n); });
           for (var j = 0; j < rel.assets.length; j++) {
             if (/BestCine-iOS-.*\.ipa$/i.test(rel.assets[j].name)) {
               var iosEl = document.getElementById('dl-ios');

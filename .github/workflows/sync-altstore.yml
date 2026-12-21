@@ -112,6 +112,7 @@ jobs:
                       "dl-mac-arm64": find_asset_url(assets_bc, r"^BestCine-macOS-arm64-.*\.dmg$"),
                       "dl-mac-x64": find_asset_url(assets_bc, r"^BestCine-macOS-x86_64-.*\.dmg$"),
                       "dl-linux": find_asset_url(assets_bc, r"^BestCine-Linux-x86_64-.*\.AppImage$"),
+                      "dl-linux-flatpak": find_asset_url(assets_bc, r"^BestCine-Linux-x86_64-.*\.flatpak$"),
                       "dl-ios": find_asset_url(assets_bc, r"^BestCine-iOS-.*\.ipa$"),
                   }
                   for elem_id, url in bc_links.items():
